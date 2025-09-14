@@ -320,7 +320,6 @@
     (ok true)
   )
 )
-
 ;; Admin functions
 (define-public (set-platform-fee-rate (new-rate uint))
   (begin
