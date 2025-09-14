@@ -225,7 +225,6 @@
     (ok true)
   )
 )
-
 ;; Batch processing for performance optimization
 (define-public (create-payment-batch (payments-data (list 50 { recipient: principal, amount: uint })))
   (let
