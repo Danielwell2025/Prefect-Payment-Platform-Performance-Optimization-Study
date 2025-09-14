@@ -188,7 +188,6 @@
         metadata: metadata
       }
     )
-    
     ;; Update balances
     (update-user-balance tx-sender (- 0 (to-int total-cost)) 0)
     (update-user-balance recipient (to-int amount) 0)
