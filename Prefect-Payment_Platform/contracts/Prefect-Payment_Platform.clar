@@ -272,7 +272,6 @@
 (define-private (calculate-batch-total (payment { recipient: principal, amount: uint }) (accumulator uint))
   (+ accumulator (get amount payment))
 )
-
 ;; Escrow functionality for performance optimization
 (define-public (create-escrow (amount uint) (unlock-delay uint))
   (let
